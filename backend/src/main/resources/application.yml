@@ -1,0 +1,77 @@
+server:
+  port: 8080
+
+deepseek:
+  api-key: 
+  base-url: https://api.deepseek.com/v1/chat/completions
+  model: deepseek-chat
+
+spring:
+  application:
+    name: AImusic
+  
+  datasource:
+    url: jdbc:h2:file:./data/aimusic
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+api:
+  base-path: /api/v1
+  music:
+    output-dir: ./output/music/
+    midi-extension: .mid
+
+logging:
+  level:
+    com.aimusic: DEBUG
+    org.hibernate.SQL: DEBUG
+
+music:
+  generation:
+    default-tempo: 120
+    default-measures: 32
+    styles:
+      classical:
+        instruments: PIANO, VIOLIN, CELLO, FLUTE
+        scales: MAJOR, MINOR, HARMONIC_MINOR
+        tempo: 90-120
+      jazz:
+        instruments: SAXOPHONE, TRUMPET, PIANO, BASS, DRUMS
+        scales: DORIAN, MIXOLYDIAN, BLUES
+        tempo: 100-160
+      pop:
+        instruments: GUITAR, BASS, DRUMS, KEYBOARD, VOCALS
+        scales: MAJOR, NATURAL_MINOR, PENTATONIC_MAJOR
+        tempo: 100-140
+      rock:
+        instruments: ELECTRIC_GUITAR, BASS, DRUMS, KEYBOARD
+        scales: MINOR, PENTATONIC_MINOR, BLUES
+        tempo: 120-180
+      ambient:
+        instruments: SYNTHESIZER, GUITAR, BASS, PAD
+        scales: MAJOR, MINOR, MODAL
+        tempo: 60-90
+      chinese:
+        instruments: GUZENG, ERHU, DIZI, PIPA, GUITAR
+        scales: PENTATONIC_MAJOR, PENTATONIC_MINOR
+        tempo: 80-120

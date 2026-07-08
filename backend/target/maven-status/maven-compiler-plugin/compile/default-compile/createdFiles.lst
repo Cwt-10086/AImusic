@@ -1,0 +1,17 @@
+com\aimusic\engine\MusicEngine.class
+com\aimusic\entity\StyleConfig$StyleConfigBuilder.class
+com\aimusic\repository\MusicCompositionRepository.class
+com\aimusic\service\DeepSeekService.class
+com\aimusic\entity\MusicComposition$MusicCompositionBuilder.class
+com\aimusic\entity\MusicComposition.class
+com\aimusic\AImusicApplication.class
+com\aimusic\config\AppConfig.class
+com\aimusic\engine\MusicEngine$NoteEvent.class
+com\aimusic\service\MusicService.class
+com\aimusic\engine\AbcToMidiConverter$NoteEvent.class
+com\aimusic\engine\MusicEngineTest.class
+com\aimusic\controller\MusicController.class
+com\aimusic\repository\StyleConfigRepository.class
+com\aimusic\engine\KeywordMapper.class
+com\aimusic\entity\StyleConfig.class
+com\aimusic\engine\AbcToMidiConverter.class
