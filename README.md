@@ -1,0 +1,2 @@
+# AImusic
+简陋的AI音乐生成工具，你可以添加模板添加任何东西使用deepseekAPI
